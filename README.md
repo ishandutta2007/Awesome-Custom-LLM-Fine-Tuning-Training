@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Mosaic AI Model Training](https://databricks.com)**  
-
-  Enterprise LLM pre-training, continued pre-training, and supervised fine-tuning service backed by Unity Catalog governance, automated GPU cluster scaling, and MLflow lineage.
-
-
-
-- **[Together AI (Fine-Tuning & Custom Models)](https://together.ai)**  
-
-  Cloud AI acceleration platform offering serverless and dedicated full-parameter or LoRA fine-tuning, DPO alignment, and instant high-throughput deployment on custom clusters.
-
-
-
-- **[Fireworks AI](https://fireworks.ai)**  
-
-  Low-latency generative AI inference and fine-tuning platform supporting rapid LoRA training, multi-LoRA hot-swapping, and reinforcement fine-tuning at scale.
-
-
-
-- **[Predibase](https://predibase.com)**  
-
-  Managed fine-tuning and serving platform built atop open-source Ludwig and LoRAX, enabling teams to train specialized small language models and serve hundreds of adapters on a single GPU.
-
-
-
-- **[Anyscale](https://anyscale.com)**  
-
-  Managed Ray compute platform built by the creators of Ray for scaling distributed LLM fine-tuning, RLHF post-training, and batch inference across multi-cloud GPU clusters.
-
-
-
-- **[Modal](https://modal.com)**  
-
-  Serverless cloud compute platform allowing AI engineers to run custom PyTorch, Unsloth, Axolotl, and vLLM fine-tuning jobs on H100/B200 GPUs directly from Python decorators.
-
-
-
-- **[OpenPipe](https://openpipe.ai)**  
-
-  End-to-end LLM fine-tuning and RL optimization platform that captures production prompt/completion logs, curates datasets, and distills expensive frontier prompts into fast fine-tuned models.
-
-
-
-- **[Lamini](https://lamini.ai)**  
-
-  Enterprise LLM platform specializing in Memory Tuning and massive Mixture-of-Memory-Experts (MoME) fine-tuning to eliminate hallucinations on proprietary enterprise data.
-
-
-
-- **[Weights & Biases (W&B Training & Weave)](https://wandb.ai)**  
-
-  AI developer platform providing real-time loss/gradient telemetry, hyperparameter sweeps, model artifact versioning, and trace evaluation for LLM training runs.
-
-
-
-- **[RunPod](https://runpod.io)**  
-
-  Cloud GPU infrastructure platform offering on-demand and serverless H100/A100/RTX clusters with one-click templates for Axolotl, LLaMA-Factory, and Unsloth training.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks Mosaic AI Model Training](https://databricks.com)** | Enterprise LLM pre-training, continued pre-training, and supervised fine-tuning service backed by Unity Catalog governance, automated GPU cluster scaling, and MLflow lineage. | Starts at ~$0.07/DBU (per-second billing) + underlying cloud GPU costs | 14-day free trial with up to $400 in platform credits (no credit card required); Community Edition free forever for basic learning | $190B valuation ($7B+ ARR) |
+| **[Fireworks AI](https://fireworks.ai)** | Low-latency generative AI inference and fine-tuning platform supporting rapid LoRA training, multi-LoRA hot-swapping, and reinforcement fine-tuning at scale. | Starts at ~$0.50 per 1M training tokens (LoRA SFT); Dedicated GPUs from ~$8.00/hr; Developer plans from $8–$10/mo | No permanent free tier; promotional sign-up credits and zero-cost training windows for select newly released models | $17.5B valuation ($1.0B–$1.3B ARR) |
+| **[Modal](https://modal.com)** | Serverless cloud compute platform allowing AI engineers to run custom PyTorch, Unsloth, Axolotl, and vLLM fine-tuning jobs on H100/B200 GPUs directly from Python decorators. | Starter: $0/mo + per-second compute; Team: $250/mo + compute | Free forever Starter tier: $30/mo in free compute credits, up to 3 seats, 250 containers, 10 GPU concurrency, 1 TiB/mo egress | $15.8B valuation ($1B+ ARR) |
+| **[Together AI (Fine-Tuning & Custom Models)](https://together.ai)** | Cloud AI acceleration platform offering serverless and dedicated full-parameter or LoRA fine-tuning, DPO alignment, and instant high-throughput deployment on custom clusters. | Starts at ~$8–$12+ per 1M training tokens (min. $15 prepaid credit purchase) | No permanent free tier; Startup Accelerator grants up to $15,000–$50,000 in credits for qualifying startups | $8.3B valuation ($1.15B+ ARR) |
+| **[Weights & Biases (W&B Training & Weave)](https://wandb.ai)** | AI developer platform providing real-time loss/gradient telemetry, hyperparameter sweeps, model artifact versioning, and trace evaluation for LLM training runs. | Pro: $60/mo; Enterprise: ~$315–$400+/seat/mo | Free forever Personal tier: capped at 5 seats and 5 GB storage | $1.3B valuation ($60M+ ARR) |
+| **[Anyscale](https://anyscale.com)** | Managed Ray compute platform built by the creators of Ray for scaling distributed LLM fine-tuning, RLHF post-training, and batch inference across multi-cloud GPU clusters. | Starts at ~$0.0135/hr for baseline CPU nodes + GPU instance rates | No permanent free tier; $100–$500 in promotional credits for new accounts | $1.0B–$1.38B valuation (~$100M est. revenue) |
+| **[RunPod](https://runpod.io)** | Cloud GPU infrastructure platform offering on-demand and serverless H100/A100/RTX clusters with one-click templates for Axolotl, LLaMA-Factory, and Unsloth training. | Community Cloud from ~$0.16/hr (RTX A5000); Secure Cloud from ~$0.27/hr; Storage $0.05–$0.20/GB/mo | No permanent free tier; occasional ~$10 promotional sign-up credits | $1.0B valuation ($325M+ ARR) |
+| **[Predibase](https://predibase.com)** | Managed fine-tuning and serving platform built atop open-source Ludwig and LoRAX, enabling teams to train specialized small language models and serve hundreds of adapters on a single GPU. | Usage-based compute & training token pricing (custom/resource-allocated) | 14-day (2-week) free trial for evaluating fine-tuning and serving | ~$100M–$500M est. acquisition valuation (acquired by Rubrik; ~$4M ARR) |
+| **[Lamini](https://lamini.ai)** | Enterprise LLM platform specializing in Memory Tuning and massive Mixture-of-Memory-Experts (MoME) fine-tuning to eliminate hallucinations on proprietary enterprise data. | Pro: $99/mo; On-Demand pay-as-you-go & Reserved per-GPU tiers | Free trial with ~$300 in introductory credits and limited free API access | ~$100M–$250M est. valuation (~$1M+ est. ARR) |
+| **[OpenPipe](https://openpipe.ai)** | End-to-end LLM fine-tuning and RL optimization platform that captures production prompt/completion logs, curates datasets, and distills expensive frontier prompts into fast fine-tuned models. | Usage-based per 1M training tokens & hosted inference | Free forever tier for initial request logs and public playground dataset testing | $6.7M funding raised (acquired by CoreWeave; est. multi-million ARR) |
 
 
 
