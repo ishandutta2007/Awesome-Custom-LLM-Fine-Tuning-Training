@@ -1,46 +1,46 @@
-# Awesome-Custom-LLM-Fine-Tuning-Training
+![Awesome Custom LLM Fine-Tuning & Training](assets/banner.svg)
 
-## Top Custom LLM Fine-Tuning & Training Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg?style=flat-square" alt="Last Updated" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Custom LLM Fine-Tuning & Training
 
+## 🧠 Top Custom LLM Fine-Tuning & Training Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+**Curated List of SaaS Products & Open-Source GitHub Projects for LLM Fine-Tuning, Post-Training, and Distributed Model Training**  
 
-*Focused on Supervised Fine-Tuning (SFT), LoRA / QLoRA Adapters, RLHF / GRPO / DPO Alignment, Distributed Multi-Node Pre-Training & Synthetic Dataset Curation*  
+*Focused on Supervised Fine-Tuning (SFT), LoRA / QLoRA / DoRA Adapters, RLHF / GRPO / DPO / ORPO Alignment, Distributed Multi-Node Pre-Training & Synthetic Dataset Curation*  
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Custom LLM Fine-Tuning & Training**. These tools adapt open-weight and frontier foundation models to domain-specific tasks via Supervised Fine-Tuning (SFT), Parameter-Efficient Fine-Tuning (LoRA/QLoRA/DoRA), Reinforcement Learning from Human Feedback or Verifiable Rewards (RLHF, DPO, ORPO, GRPO), distributed FSDP/DeepSpeed cluster orchestration, and automated synthetic dataset generation.
 
+> 💡 **Contributions welcome!** Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
+---
 
-**Examples** include Databricks Mosaic AI Model Training, Anyscale, Modal, Together AI, Fireworks AI, Lamini, Predibase, OpenPipe, Weights & Biases, and RunPod (the category leaders). 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for high-speed single/multi-GPU fine-tuning (`Unsloth`, `LLaMA-Factory`, `Axolotl`, `torchtune`, `TRL`), large-scale distributed pre-training & RL (`DeepSpeed`, `Megatron-LM`, `veRL`, `OpenRLHF`, `TorchTitan`), synthetic dataset & evaluation pipelines (`Distilabel`, `NeMo Curator`, `lm-evaluation-harness`), and experiment tracking (`MLflow`, `SkyPilot`) — ideal for ML engineers, AI researchers, and organizations training sovereign custom language models.
+## 📊 Sector Overview & Market Dynamics
 
+The global **Custom LLM Fine-Tuning & AI Model Training** market is estimated at **$15B–$25B+ in 2026** (spanning managed fine-tuning platforms, serverless GPU clouds, and enterprise post-training infrastructure), growing rapidly as organizations shift from generic frontier APIs to specialized, domain-tuned open-weight models. The sector is **moderately concentrated at the top**—with hyperscale/unicorn platforms like Databricks, Fireworks AI, Modal, and Together AI capturing the majority of enterprise ARR—while remaining **vibrantly fragmented** across specialized open-source frameworks, RLHF/GRPO toolkits, and developer-first GPU clouds.
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,130 +55,110 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Lamini](https://lamini.ai)** | Enterprise LLM platform specializing in Memory Tuning and massive Mixture-of-Memory-Experts (MoME) fine-tuning to eliminate hallucinations on proprietary enterprise data. | Pro: $99/mo; On-Demand pay-as-you-go & Reserved per-GPU tiers | Free trial with ~$300 in introductory credits and limited free API access | ~$100M–$250M est. valuation (~$1M+ est. ARR) |
 | **[OpenPipe](https://openpipe.ai)** | End-to-end LLM fine-tuning and RL optimization platform that captures production prompt/completion logs, curates datasets, and distills expensive frontier prompts into fast fine-tuned models. | Usage-based per 1M training tokens & hosted inference | Free forever tier for initial request logs and public playground dataset testing | $6.7M funding raised (acquired by CoreWeave; est. multi-million ARR) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
+- **[Transformers (Hugging Face)](https://github.com/huggingface/transformers)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/transformers?style=social&color=white)](https://github.com/huggingface/transformers/stargazers)  
+  Foundational model-definition and training framework providing standardized architectures, tokenizers, and `Trainer` APIs for pre-training and fine-tuning thousands of open-weight LLMs.
 
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** [![GitHub stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
+  High-performance C/C++ inference and quantization engine for converting fine-tuned Safetensors checkpoints into GGUF format for local CPU/edge deployment.
 
-- **[Unsloth](https://github.com)**  
+- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+  High-throughput, memory-efficient LLM serving engine with PagedAttention and multi-LoRA adapter serving, widely used for both inference and RLHF/GRPO rollout generation.
 
+- **[Unsloth](https://github.com/unslothai/unsloth)** [![GitHub stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social&color=white)](https://github.com/unslothai/unsloth/stargazers)  
   Ultra-fast open-source LLM fine-tuning and reinforcement learning framework delivering 2x–5x faster training and up to 70% less VRAM usage via custom Triton kernels with zero accuracy loss.
 
-
-
-- **[LLaMA-Factory](https://github.com)**  
-
+- **[LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory)** [![GitHub stars](https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=social&color=white)](https://github.com/hiyouga/LLaMA-Factory/stargazers)  
   Unified, zero-code WebUI and CLI fine-tuning platform supporting 100+ open-weight LLMs/VLMs across SFT, LoRA, QLoRA, DPO, PPO, KTO, and ORPO with DeepSpeed/FSDP.
 
+- **[Ray (Ray Train)](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+  Distributed compute framework for orchestrating fault-tolerant, multi-node PyTorch, DeepSpeed, and RLHF fine-tuning workers at scale.
 
-
-- **[Axolotl](https://github.com)**  
-
-  YAML-driven post-training harness streamlining multi-GPU fine-tuning, sequence packing, FlashAttention-2/3, QLoRA, DPO, and GRPO across Hugging Face architectures.
-
-
-
-- **[TRL (Transformer Reinforcement Learning — Hugging Face)](https://github.com)**  
-
-  Full-stack post-training library providing `SFTTrainer`, `DPOTrainer`, `GRPOTrainer`, `PPOTrainer`, and reward modeling natively integrated with Transformers and PEFT.
-
-
-
-- **[PEFT (Parameter-Efficient Fine-Tuning — Hugging Face)](https://github.com)**  
-
-  Foundational library implementing LoRA, QLoRA, DoRA, AdaLoRA, IA3, and prefix-tuning so massive language models can be adapted on consumer and enterprise GPUs.
-
-
-
-- **[torchtune (PyTorch Native)](https://github.com)**  
-
-  Official PyTorch-native library offering clean, hackable, memory-efficient recipes for fine-tuning, quantizing (QAT), and post-training Llama, Qwen, Gemma, and Mistral models.
-
-
-
-- **[DeepSpeed (Microsoft)](https://github.com)**  
-
+- **[DeepSpeed (Microsoft)](https://github.com/microsoft/DeepSpeed)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/DeepSpeed?style=social&color=white)](https://github.com/microsoft/DeepSpeed/stargazers)  
   Deep learning optimization library powering billion- and trillion-parameter distributed training via ZeRO Stage 1/2/3 memory partitioning, CPU/NVMe offloading, and 3D parallelism.
 
+- **[llm.c](https://github.com/karpathy/llm.c)** [![GitHub stars](https://img.shields.io/github/stars/karpathy/llm.c?style=social&color=white)](https://github.com/karpathy/llm.c/stargazers)  
+  Minimalist, pure C/CUDA implementation for pre-training and fine-tuning LLMs (such as GPT-2 and Llama 3) without heavy Python framework overhead.
 
-
-- **[veRL (Volcano Engine Reinforcement Learning — ByteDance)](https://github.com)**  
-
-  Flexible, production-grade RLHF and GRPO post-training framework built on HybridFlow combining FSDP/Megatron training with vLLM/SGLang high-throughput rollout generation.
-
-
-
-- **[OpenRLHF](https://github.com)**  
-
-  High-performance open-source RLHF framework built on Ray, vLLM, and DeepSpeed supporting scalable PPO, DPO, GRPO, and iterative reward-model training.
-
-
-
-- **[NVIDIA Megatron-LM](https://github.com)** & **[NeMo Framework](https://github.com)**  
-
-  GPU-optimized distributed pre-training and post-training frameworks implementing tensor, pipeline, context, and expert parallelism (MoE) at multi-thousand GPU scale.
-
-
-
-- **[TorchTitan (PyTorch)](https://github.com)**  
-
-  PyTorch-native platform for large-scale generative AI pre-training demonstrating clean 4D parallelism (`FSDP2`, Tensor Parallel, Pipeline Parallel, Context Parallel) and Float8 training.
-
-
-
-- **[SkyPilot](https://github.com)**  
-
-  Cloud-agnostic ML infrastructure broker that automatically provisions the cheapest available GPUs across AWS, GCP, Azure, Lambda, and RunPod for spot-resilient training jobs.
-
-
-
-- **[Distilabel (Argilla)](https://github.com)**  
-
-  Open-source framework for synthetic data generation and AI feedback pipelines, building high-quality SFT instruction datasets and DPO preference pairs using teacher LLMs.
-
-
-
-- **[bitsandbytes](https://github.com)**  
-
-  Lightweight Python wrapper around custom CUDA/ROCm kernels enabling 8-bit and 4-bit NormalFloat (`NF4`) quantization and paged optimizers essential for QLoRA fine-tuning.
-
-
-
-- **[LitGPT (Lightning AI)](https://github.com)**  
-
-  Hackable, self-contained collection of 20+ open-weight LLM architectures with clean PyTorch Lightning recipes for pre-training, LoRA/Adapter fine-tuning, and quantization.
-
-
-
-- **[MergeKit](https://github.com)**  
-
-  Toolkit for merging pre-trained and fine-tuned language models using SLERP, TIES, DARE, and frankenmerging techniques without additional GPU training compute.
-
-
-
-- **[LM Evaluation Harness (EleutherAI)](https://github.com)**  
-
-  The industry-standard unified benchmarking framework for evaluating fine-tuned models across 200+ academic, reasoning, coding, and safety benchmarks.
-
-
-
-- **[MLflow](https://github.com)**  
-
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source ML lifecycle platform tracking fine-tuning hyperparameters, loss curves, adapter checkpoints, and model registry lineage across local and cloud clusters.
 
+- **[FlashAttention](https://github.com/Dao-AILab/flash-attention)** [![GitHub stars](https://img.shields.io/github/stars/Dao-AILab/flash-attention?style=social&color=white)](https://github.com/Dao-AILab/flash-attention/stargazers)  
+  IO-aware exact attention CUDA kernels that dramatically accelerate LLM training throughput and reduce memory footprint on modern GPUs.
 
+- **[veRL (Volcano Engine Reinforcement Learning — ByteDance)](https://github.com/volcengine/verl)** [![GitHub stars](https://img.shields.io/github/stars/volcengine/verl?style=social&color=white)](https://github.com/volcengine/verl/stargazers)  
+  Flexible, production-grade RLHF and GRPO post-training framework built on HybridFlow combining FSDP/Megatron training with vLLM/SGLang high-throughput rollout generation.
 
-### Additional Strong Open-Source Options
+- **[PEFT (Parameter-Efficient Fine-Tuning — Hugging Face)](https://github.com/huggingface/peft)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/peft?style=social&color=white)](https://github.com/huggingface/peft/stargazers)  
+  Foundational library implementing LoRA, QLoRA, DoRA, AdaLoRA, IA3, and prefix-tuning so massive language models can be adapted on consumer and enterprise GPUs.
 
+- **[TRL (Transformer Reinforcement Learning — Hugging Face)](https://github.com/huggingface/trl)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/trl?style=social&color=white)](https://github.com/huggingface/trl/stargazers)  
+  Full-stack post-training library providing `SFTTrainer`, `DPOTrainer`, `GRPOTrainer`, `PPOTrainer`, and reward modeling natively integrated with Transformers and PEFT.
 
+- **[NVIDIA NeMo Framework](https://github.com/NVIDIA/NeMo)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo?style=social&color=white)](https://github.com/NVIDIA/NeMo/stargazers)  
+  End-to-end cloud-native framework for building, customizing, and deploying generative AI models with Megatron Core, NeMo Curator, and RLHF/DPO alignment.
 
-- **[Ray (Ray Train)](https://github.com)** for orchestrating fault-tolerant, multi-node distributed PyTorch and DeepSpeed fine-tuning workers.
+- **[NVIDIA Megatron-LM](https://github.com/NVIDIA/Megatron-LM)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/Megatron-LM?style=social&color=white)](https://github.com/NVIDIA/Megatron-LM/stargazers)  
+  GPU-optimized distributed pre-training and post-training library implementing tensor, pipeline, context, and expert parallelism (MoE) at multi-thousand GPU scale.
 
-- **[FlashAttention](https://github.com)** and **[Liger-Kernel (LinkedIn)](https://github.com)** for fused Triton/CUDA kernels that dramatically accelerate LLM training throughput and cut peak memory.
+- **[LM Evaluation Harness (EleutherAI)](https://github.com/EleutherAI/lm-evaluation-harness)** [![GitHub stars](https://img.shields.io/github/stars/EleutherAI/lm-evaluation-harness?style=social&color=white)](https://github.com/EleutherAI/lm-evaluation-harness/stargazers)  
+  The industry-standard unified benchmarking framework for evaluating fine-tuned models across 200+ academic, reasoning, coding, and safety benchmarks.
 
-- **[vLLM](https://github.com)** and **[LoRAX (Predibase)](https://github.com)** for serving hundreds of dynamically loaded fine-tuned LoRA adapters on a single GPU.
+- **[LitGPT (Lightning AI)](https://github.com/Lightning-AI/litgpt)** [![GitHub stars](https://img.shields.io/github/stars/Lightning-AI/litgpt?style=social&color=white)](https://github.com/Lightning-AI/litgpt/stargazers)  
+  Hackable, self-contained collection of 20+ open-weight LLM architectures with clean PyTorch Lightning recipes for pre-training, LoRA/Adapter fine-tuning, and quantization.
 
-- **[Argilla](https://github.com)** for human-in-the-loop dataset curation, preference annotation, and prompt/response quality auditing before SFT/DPO training.
+- **[Axolotl](https://github.com/axolotl-ai-cloud/axolotl)** [![GitHub stars](https://img.shields.io/github/stars/axolotl-ai-cloud/axolotl?style=social&color=white)](https://github.com/axolotl-ai-cloud/axolotl/stargazers)  
+  YAML-driven post-training harness streamlining multi-GPU fine-tuning, sequence packing, FlashAttention-2/3, QLoRA, DPO, and GRPO across Hugging Face architectures.
 
-- **[llama.cpp](https://github.com)** for converting and quantizing fine-tuned Safetensors checkpoints into GGUF format for local CPU/edge inference.
+- **[SkyPilot](https://github.com/skypilot-org/skypilot)** [![GitHub stars](https://img.shields.io/github/stars/skypilot-org/skypilot?style=social&color=white)](https://github.com/skypilot-org/skypilot/stargazers)  
+  Cloud-agnostic ML infrastructure broker that automatically provisions the cheapest available GPUs across AWS, GCP, Azure, Lambda, and RunPod for spot-resilient training jobs.
+
+- **[OpenRLHF](https://github.com/OpenRLHF/OpenRLHF)** [![GitHub stars](https://img.shields.io/github/stars/OpenRLHF/OpenRLHF?style=social&color=white)](https://github.com/OpenRLHF/OpenRLHF/stargazers)  
+  High-performance open-source RLHF framework built on Ray, vLLM, and DeepSpeed supporting scalable PPO, DPO, GRPO, and iterative reward-model training.
+
+- **[bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes)** [![GitHub stars](https://img.shields.io/github/stars/bitsandbytes-foundation/bitsandbytes?style=social&color=white)](https://github.com/bitsandbytes-foundation/bitsandbytes/stargazers)  
+  Lightweight Python wrapper around custom CUDA/ROCm kernels enabling 8-bit and 4-bit NormalFloat (`NF4`) quantization and paged optimizers essential for QLoRA fine-tuning.
+
+- **[MergeKit](https://github.com/arcee-ai/mergekit)** [![GitHub stars](https://img.shields.io/github/stars/arcee-ai/mergekit?style=social&color=white)](https://github.com/arcee-ai/mergekit/stargazers)  
+  Toolkit for merging pre-trained and fine-tuned language models using SLERP, TIES, DARE, and frankenmerging techniques without additional GPU training compute.
+
+- **[Liger-Kernel (LinkedIn)](https://github.com/linkedin/Liger-Kernel)** [![GitHub stars](https://img.shields.io/github/stars/linkedin/Liger-Kernel?style=social&color=white)](https://github.com/linkedin/Liger-Kernel/stargazers)  
+  Collection of fused Triton kernels for LLM training (RMSNorm, RoPE, SwiGLU, CrossEntropy) that boost throughput and cut peak GPU memory.
+
+- **[TorchTitan (PyTorch)](https://github.com/pytorch/torchtitan)** [![GitHub stars](https://img.shields.io/github/stars/pytorch/torchtitan?style=social&color=white)](https://github.com/pytorch/torchtitan/stargazers)  
+  PyTorch-native platform for large-scale generative AI pre-training demonstrating clean 4D parallelism (`FSDP2`, Tensor Parallel, Pipeline Parallel, Context Parallel) and Float8 training.
+
+- **[torchtune (PyTorch Native)](https://github.com/pytorch/torchtune)** [![GitHub stars](https://img.shields.io/github/stars/pytorch/torchtune?style=social&color=white)](https://github.com/pytorch/torchtune/stargazers)  
+  Official PyTorch-native library offering clean, hackable, memory-efficient recipes for fine-tuning, quantizing (QAT), and post-training Llama, Qwen, Gemma, and Mistral models.
+
+- **[Argilla](https://github.com/argilla-io/argilla)** [![GitHub stars](https://img.shields.io/github/stars/argilla-io/argilla?style=social&color=white)](https://github.com/argilla-io/argilla/stargazers)  
+  Collaboration platform for human-in-the-loop dataset curation, preference annotation, and prompt/response quality auditing before SFT/DPO training.
+
+- **[LLM Foundry (MosaicML)](https://github.com/mosaicml/llm-foundry)** [![GitHub stars](https://img.shields.io/github/stars/mosaicml/llm-foundry?style=social&color=white)](https://github.com/mosaicml/llm-foundry/stargazers)  
+  Production-grade codebase for pre-training, fine-tuning, and evaluating MPT and Llama-family LLMs on multi-node GPU clusters with Composer and FSDP.
+
+- **[Distilabel (Argilla)](https://github.com/argilla-io/distilabel)** [![GitHub stars](https://img.shields.io/github/stars/argilla-io/distilabel?style=social&color=white)](https://github.com/argilla-io/distilabel/stargazers)  
+  Open-source framework for synthetic data generation and AI feedback pipelines, building high-quality SFT instruction datasets and DPO preference pairs using teacher LLMs.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Custom-LLM-Fine-Tuning-Training&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Custom-LLM-Fine-Tuning-Training&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Custom LLM Fine-Tuning & Training**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your ML engineering and AI research community
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
